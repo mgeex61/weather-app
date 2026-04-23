@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="weather-default">
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <main class="app-shell">
+    <section class="weather-card">
+      <div class="top-section">
+        <p class="eyebrow">Weather</p>
+        <h1>Wetter App</h1>
+        <p class="subheadline">Live-Wetter mit modernem UI und Forecast.</p>
+      </div>
+
+      <div class="search-row">
+        <input
+          type="text"
+          id="cityInput"
+          placeholder="Stadt eingeben, z. B. Duisburg"
+          autocomplete="off"
+        >
+        <button id="searchBtn">Suchen</button>
+      </div>
+
+      <div id="messageBox" class="message-box hidden"></div>
+
+      <div id="loadingBox" class="loading-box hidden">
+        <div class="spinner"></div>
+        <span>Wetter wird geladen...</span>
+      </div>
+
+      <section id="currentWeather" class="current-weather hidden">
+        <div class="main-weather">
+          <div>
+            <p id="locationText" class="location-text">Duisburg</p>
+            <h2 id="temperatureText" class="temperature-text">18°C</h2>
+            <p id="descriptionText" class="description-text">Leicht bewölkt</p>
+          </div>
+
+          <div class="weather-icon-wrap">
+            <div id="weatherEmoji" class="weather-emoji">☀️</div>
+          </div>
+        </div>
+
+        <div class="details-grid">
+          <div class="detail-card">
+            <span class="detail-label">Gefühlt</span>
+            <span id="feelsLikeText" class="detail-value">17°C</span>
+          </div>
+
+          <div class="detail-card">
+            <span class="detail-label">Wind</span>
+            <span id="windText" class="detail-value">14 km/h</span>
+          </div>
+
+          <div class="detail-card">
+            <span class="detail-label">Luftfeuchtigkeit</span>
+            <span id="humidityText" class="detail-value">61%</span>
+          </div>
+
+          <div class="detail-card">
+            <span class="detail-label">Max / Min</span>
+            <span id="minMaxText" class="detail-value">22° / 13°</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="forecastSection" class="forecast-section hidden">
+        <div class="section-head">
+          <h3>3-Tage-Vorschau</h3>
+        </div>
+
+        <div id="forecastGrid" class="forecast-grid"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
